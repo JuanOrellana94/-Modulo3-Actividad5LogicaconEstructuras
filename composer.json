@@ -1,0 +1,17 @@
+{
+    "name": "jdmo0/m4a4-algoritosde-ordenamiento",
+    "description": "3 ejercicios con algoritmos de ordenamiento",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Jdmo0\\M4a4AlgoritosdeOrdenamiento\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Juan Medrano",
+            "email": "jdorellana94@gmail.com"
+        }
+    ],
+    "require": {}
+}
